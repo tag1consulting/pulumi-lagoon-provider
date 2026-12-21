@@ -134,7 +134,7 @@ jobs:
   test-install-python:
     name: Test Python installation
     needs: build-python
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         python-version: ['3.9', '3.11', '3.12', '3.13', '3.14']
